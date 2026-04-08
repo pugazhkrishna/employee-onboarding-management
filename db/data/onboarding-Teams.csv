@@ -1,0 +1,11 @@
+code,name,description,isActive
+MM,Materials Management,SAP MM Module,true
+SD,Sales and Distribution,SAP SD Module,true
+FI,Financial Accounting,SAP FI Module,true
+CO,Controlling,SAP CO Module,true
+PP,Production Planning,SAP PP Module,true
+QM,Quality Management,SAP QM Module,true
+PM,Plant Maintenance,SAP PM Module,true
+SF,SuccessFactors,SAP SF Module,true
+ARIBA,SAP Ariba,Procurement Cloud,true
+NONSAP,Non SAP,External Systems,true
